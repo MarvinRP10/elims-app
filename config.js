@@ -21,6 +21,6 @@ window.ELIMS_CONFIG = {
   //     En proyectos viejos se llama "anon key"; también sirve.
   //  NUNCA pegues aquí la "Secret key" ni la "service_role".
   // ---------------------------------------------------------------
-  supabaseUrl: "",
-  supabaseKey: "",
+  supabaseUrl: "https://xkfiovdngntaukldzvmy.supabase.co",
+  supabaseKey: "sb_publishable_OiAUvYfoMryCIL8Obj8a3w_haH--7fW",
 };
